@@ -59,4 +59,4 @@ The server checks checkpoint order, laps, finish order, times, deliveries and re
 
 ## 🙌 Credits
 
-Game created by **Sleek**. Multiplayer.
+Game created by **Sleek**.
